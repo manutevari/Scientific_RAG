@@ -1,13 +1,13 @@
-# Document RAG
+# Scientific RAG
 
-A small Streamlit app for asking questions over uploaded documents.
+A small Streamlit app for evidence-grounded scientific question answering over uploaded documents.
 
 ## What It Does
 
 - Upload one or more files: ZIP, PDF, TXT, Markdown, JSON, CSV/TSV, Excel, or images.
-- Ask a question.
+- Ask scientific questions about methods, values, tables, figures, structures, assays, or limitations.
 - Retrieve relevant chunks with TF-IDF and numeric/table boosts.
-- Answer from uploaded documents by default.
+- Answer from uploaded scientific evidence by default.
 - Optionally allow general/open-source knowledge.
 - Optionally show a simple Planner -> Executor -> Verifier conversation.
 - Download answers as Markdown, JSON, CSV, HTML, or TXT.

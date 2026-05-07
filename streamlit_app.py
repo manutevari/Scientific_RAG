@@ -19,7 +19,7 @@ from multi_agent import (
 )
 
 
-st.set_page_config(page_title="Document RAG", layout="wide")
+st.set_page_config(page_title="Scientific RAG", layout="wide")
 
 
 def save_upload(file: Any) -> Path:
@@ -58,8 +58,8 @@ for key in ("OPENAI_API_KEY", "GROK_API_KEY", "GOOGLE_API_KEY", "HF_TOKEN", "OPE
         os.environ[key] = str(st.secrets[key])
 
 
-st.title("Document RAG")
-st.caption("Upload documents, ask questions, answer from the uploads. Simple on purpose.")
+st.title("Scientific RAG")
+st.caption("Upload scientific documents and ask evidence-grounded questions about methods, values, tables, structures, assays, and limitations.")
 
 with st.sidebar:
     files = st.file_uploader(
@@ -89,7 +89,7 @@ with st.spinner("Indexing..."):
 
 st.success(summary)
 
-query = st.text_area("Ask a question", height=100, placeholder="Ask only what should be answered from the uploaded documents.")
+query = st.text_area("Scientific query", height=100, placeholder="Example: Compare the reported binding values, methods, domains, structures, or table results using only uploaded evidence.")
 ask = st.button("Ask", type="primary")
 
 preview = retrieve(corpus, query or "summary", top_k)
